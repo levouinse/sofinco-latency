@@ -47,7 +47,7 @@ python sofinco_latency.py curl https://github.com
 ```
 Given host address: https://github.com
 
-Connected to https://github.com at 140.82.121.3:443
+Connected to https://github.com at 127.0.0.1:443
 
 Remote Host Details
 Country      : Germany
