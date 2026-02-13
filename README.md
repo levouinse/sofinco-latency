@@ -98,9 +98,6 @@ Status 200 occurred 5 times.
 - Metrics: E2E application delay, TCP delay (tshark), Network delay (ping), Bandwidth (iperf3)
 - YAML configuration file support
 
-## Repository
-
-https://github.com/levouinse/sofinco-latency
 
 ## Notes
 
